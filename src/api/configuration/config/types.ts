@@ -59,6 +59,7 @@ export interface ConnectionConfig extends ConnectionProfile {
   keepActionSpooledFiles: boolean;
   autoUpdateDirectoryPermissions: string;
   mapepireJavaVersion: string
+  mapepireTimeout: number
   mapepireUseServer: boolean
   mapepireServerPort: number
   mapepireAllowSelfCert: boolean
@@ -89,6 +90,7 @@ export interface GlobalConfiguration {
   'debug.certificateDirectory': string;
   autoRefresh: boolean;
   safeDeleteMode: boolean;
+  checkTerminalScrollback: boolean;
   'ObjectBrowser.showNamesInLowercase': boolean;
   'ObjectBrowser.sortObjectsByName': boolean;
   'ObjectBrowser.filterDetails': FilterDetails;
